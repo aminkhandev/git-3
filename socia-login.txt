@@ -1,2 +1,3 @@
-conflict2
-feature2
+Login OR
+SignUp
+commit 3
